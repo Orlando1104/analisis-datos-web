@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Datos con JavaScript</title>
+    <!-- Se incluye la librería Plotly para los gráficos -->
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <!-- Se enlaza la hoja de estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Réplica de Hoja de Cálculo de Análisis de Datos</h1>
+        <div class="input-section">
+            <label for="multiplicationFactor">Factor de multiplicación de los coeficientes:</label>
+            <input type="number" id="multiplicationFactor" value="10" step="any">
+            <button onclick="runAnalysis()">Calcular y Actualizar</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección para la tabla de Coeficientes -->
+        <div class="data-container">
+            <h2>Coeficientes Generados</h2>
+            <div id="coefficients-table"></div>
+        </div>
+        
+        <!-- Sección para el gráfico y tabla de Y Normalizado -->
+        <div class="container-block">
+            <div class="chart-container" id="normalized-chart"></div>
+            <div class="table-container" id="normalized-table-container">
+                <h3>Datos Normalizados</h3>
+            </div>
+        </div>
+
+        <!-- Sección para el gráfico y tabla de Rango 0.1 -->
+        <div class="container-block">
+            <div class="chart-container" id="range-01-chart"></div>
+            <div class="table-container" id="range-01-table-container">
+                 <h3>Tabla Y promedio (Rango 0.1)</h3>
+            </div>
+        </div>
+
+        <!-- Sección para el gráfico y tabla de Rango 0.05 -->
+        <div class="container-block">
+            <div class="chart-container" id="range-005-chart"></div>
+            <div class="table-container" id="range-005-table-container">
+                <h3>Tabla Y promedio (Rango 0.05)</h3>
+            </div>
+        </div>
+
+        <!-- Sección para el gráfico combinado -->
+        <div class="container-block-full">
+            <div class="chart-container" id="combined-chart"></div>
+        </div>
+    </main>
+    
+    <!-- Se enlaza el archivo de JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
